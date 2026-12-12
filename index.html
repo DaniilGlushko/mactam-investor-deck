@@ -42,6 +42,7 @@ p{margin:0;}
 .stage{width:calc(1920px*var(--s));height:calc(1080px*var(--s));margin:0 auto 24px;overflow:hidden;border-radius:12px;position:relative;}
 .stage>section{position:absolute;left:0;top:0;width:1920px;height:1080px;transform:scale(var(--s));transform-origin:0 0;}
 .stage aside{display:none;}
+.stage section>*:not(img):not(aside):not(.foot):not([style*="position:absolute"]){position:relative;}
 .wrap{padding:24px 0 8px;}
 </style></head>
 <body><div class="wrap">
